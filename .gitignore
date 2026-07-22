@@ -1,0 +1,55 @@
+# Python
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# PyTorch and Machine Learning
+*.pt
+*.pth
+*.ckpt
+model/checkpoints/*
+!model/checkpoints/.gitkeep
+model/logs/*
+!model/logs/.gitkeep
+
+# Virtual environments
+.env
+.venv
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+
+# Node.js
+frontend/node_modules/
+frontend/dist/
+frontend/.npm
+frontend/dist-ssr/
+frontend/*.local
+
+# Backend outputs/uploads
+backend/uploads/*
+!backend/uploads/.gitkeep
+backend/outputs/*
+!backend/outputs/.gitkeep
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+Icon\r
+
+# IDEs and Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+.directory
+
+# Misc
+*.orig.*
+
+# Jupyter Notebooks
+.ipynb_checkpoints

@@ -1,0 +1,27 @@
+# Core model + inference
+torch
+torchvision
+numpy
+scipy
+scikit-image
+trimesh
+fast-simplification
+Rtree
+Pillow
+tqdm
+
+# Rendering (DRR generation / mesh export)
+pyrender
+pyglet
+matplotlib
+
+# Medical imaging / dataset building
+pydicom
+nibabel
+huggingface-hub
+TotalSegmentator
+
+# Backend API
+fastapi
+uvicorn[standard]
+python-multipart
